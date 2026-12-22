@@ -1,0 +1,36 @@
+FoamFile { version 2.0; format ascii; class dictionary; object blockMeshDict; }
+scale 1;
+// Room 9 m long (x), 3 m high (y), 2D (z thickness 0.1 m, one cell)
+// y is split at 0.48 (outlet top) and 2.832 (inlet bottom) so the
+// inlet/outlet patches match block faces exactly.
+vertices
+(
+    (0 0 0)     (9 0 0)     (9 0.48 0)     (0 0.48 0)
+    (0 2.832 0) (9 2.832 0)
+    (0 3 0)     (9 3 0)
+    (0 0 0.1)   (9 0 0.1)   (9 0.48 0.1)   (0 0.48 0.1)
+    (0 2.832 0.1) (9 2.832 0.1)
+    (0 3 0.1)   (9 3 0.1)
+);
+blocks
+(
+    hex (0 1 2 3  8 9 10 11)   (200 16 1) simpleGrading (1 1 1)   // bottom (outlet side)
+    hex (3 2 5 4  11 10 13 12) (200 60 1) simpleGrading (1 1 1)   // middle
+    hex (4 5 7 6  12 13 15 14) (200 12 1) simpleGrading (1 0.5 1) // top (jet layer, finer at ceiling)
+);
+boundary
+(
+    inlet   { type patch; faces ((4 6 14 12)); }
+    outlet  { type patch; faces ((1 2 10 9));  }
+    walls
+    {
+        type wall;
+        faces
+        (
+            (0 3 11 8) (3 4 12 11) (6 7 15 14)   // left wall (below/above inlet) and ceiling
+            (0 1 9 8)                              // floor
+            (2 5 13 10) (5 7 15 13)               // right wall above outlet
+        );
+    }
+    frontAndBack { type empty; faces ((0 1 2 3) (3 2 5 4) (4 5 7 6) (8 9 10 11) (11 10 13 12) (12 13 15 14)); }
+);

@@ -1,0 +1,18 @@
+FoamFile { version 2.0; format ascii; class dictionary; object heatDict; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (T phi U); }
+  wallHeatFluxFO { type wallHeatFlux; libs (fieldFunctionObjects); writeControl none; }
+  Q_occupants { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name occupants; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_equipment { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name equipment; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_lights { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name lighting; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_window { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name window; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_room { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name room; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_desks { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name desks; operation areaIntegrate; fields (wallHeatFlux); }
+  Q_cabinet { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name furniture; operation areaIntegrate; fields (wallHeatFlux); }
+  m_supply { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name supply; operation sum; fields (phi); }
+  T_supply { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name supply; operation weightedAverage; weightField phi; fields (T); }
+  m_return { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name return; operation sum; fields (phi); }
+  T_return { type surfaceFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType patch; name return; operation weightedAverage; weightField phi; fields (T); }
+  Tvol { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType all; operation volAverage; fields (T); }
+}

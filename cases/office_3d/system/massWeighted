@@ -1,0 +1,10 @@
+FoamFile { version 2.0; format ascii; class dictionary; object massWeighted; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (phi T); }
+  Tret_mw { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation weightedAverage; weightField phi; fields (T); }
+  Tsup_mw { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name supply; operation weightedAverage; weightField phi; fields (T); }
+  Tret_a  { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation areaAverage; fields (T); }
+  Tret_max{ type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation max; fields (T); }
+  Tret_min{ type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation min; fields (T); }
+}

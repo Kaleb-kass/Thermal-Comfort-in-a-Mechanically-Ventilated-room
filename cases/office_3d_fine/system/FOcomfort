@@ -1,0 +1,12 @@
+FoamFile { version 2.0; format ascii; class dictionary; object FOcomfort; }
+comfort
+{
+    type comfort; libs (fieldFunctionObjects);
+    clothing 1.0;        // clo, winter indoor clothing
+    metabolicRate 1.2;   // met, seated light office work
+    extWork 0.0;
+    relHumidity 40.0;    // %
+    pSat 0.0; tolerance 1e-4; maxClothIter 100;
+    meanVelocity false;
+    writeControl writeTime; log true;
+}

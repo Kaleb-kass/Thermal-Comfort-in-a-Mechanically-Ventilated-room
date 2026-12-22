@@ -1,0 +1,92 @@
+FoamFile { version 2.0; format ascii; class dictionary; object checkDict; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (wallHeatFlux); }
+  Q_occupants_head1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head1; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_head1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head1; operation areaAverage; fields (T); }
+  Q_occupants_head2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head2; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_head2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head2; operation areaAverage; fields (T); }
+  Q_occupants_head3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head3; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_head3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head3; operation areaAverage; fields (T); }
+  Q_occupants_head4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head4; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_head4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name head4; operation areaAverage; fields (T); }
+  Q_occupants_torso1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso1; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_torso1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso1; operation areaAverage; fields (T); }
+  Q_occupants_torso2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso2; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_torso2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso2; operation areaAverage; fields (T); }
+  Q_occupants_torso3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso3; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_torso3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso3; operation areaAverage; fields (T); }
+  Q_occupants_torso4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso4; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_torso4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name torso4; operation areaAverage; fields (T); }
+  Q_occupants_thigh1L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh1L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh1L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh1L; operation areaAverage; fields (T); }
+  Q_occupants_thigh1R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh1R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh1R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh1R; operation areaAverage; fields (T); }
+  Q_occupants_shin1L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin1L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin1L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin1L; operation areaAverage; fields (T); }
+  Q_occupants_shin1R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin1R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin1R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin1R; operation areaAverage; fields (T); }
+  Q_occupants_thigh2L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh2L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh2L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh2L; operation areaAverage; fields (T); }
+  Q_occupants_thigh2R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh2R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh2R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh2R; operation areaAverage; fields (T); }
+  Q_occupants_shin2L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin2L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin2L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin2L; operation areaAverage; fields (T); }
+  Q_occupants_shin2R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin2R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin2R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin2R; operation areaAverage; fields (T); }
+  Q_occupants_thigh3L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh3L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh3L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh3L; operation areaAverage; fields (T); }
+  Q_occupants_thigh3R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh3R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh3R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh3R; operation areaAverage; fields (T); }
+  Q_occupants_shin3L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin3L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin3L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin3L; operation areaAverage; fields (T); }
+  Q_occupants_shin3R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin3R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin3R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin3R; operation areaAverage; fields (T); }
+  Q_occupants_thigh4L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh4L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh4L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh4L; operation areaAverage; fields (T); }
+  Q_occupants_thigh4R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh4R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_thigh4R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name thigh4R; operation areaAverage; fields (T); }
+  Q_occupants_shin4L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin4L; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin4L { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin4L; operation areaAverage; fields (T); }
+  Q_occupants_shin4R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin4R; operation areaIntegrate; fields (wallHeatFlux); }
+  T_occupants_shin4R { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name shin4R; operation areaAverage; fields (T); }
+  Q_equipment_monitor1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor1; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_monitor1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor1; operation areaAverage; fields (T); }
+  Q_equipment_monitor2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor2; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_monitor2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor2; operation areaAverage; fields (T); }
+  Q_equipment_monitor3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor3; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_monitor3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor3; operation areaAverage; fields (T); }
+  Q_equipment_monitor4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor4; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_monitor4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name monitor4; operation areaAverage; fields (T); }
+  Q_equipment_laptop1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop1; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_laptop1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop1; operation areaAverage; fields (T); }
+  Q_equipment_laptop2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop2; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_laptop2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop2; operation areaAverage; fields (T); }
+  Q_equipment_laptop3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop3; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_laptop3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop3; operation areaAverage; fields (T); }
+  Q_equipment_laptop4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop4; operation areaIntegrate; fields (wallHeatFlux); }
+  T_equipment_laptop4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name laptop4; operation areaAverage; fields (T); }
+  Q_lights_lights { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name lights; operation areaIntegrate; fields (wallHeatFlux); }
+  T_lights_lights { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name lights; operation areaAverage; fields (T); }
+  Q_window_window { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name window; operation areaIntegrate; fields (wallHeatFlux); }
+  T_window_window { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name window; operation areaAverage; fields (T); }
+  Q_room_room { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name room; operation areaIntegrate; fields (wallHeatFlux); }
+  T_room_room { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name room; operation areaAverage; fields (T); }
+  Q_desks_desk1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk1; operation areaIntegrate; fields (wallHeatFlux); }
+  T_desks_desk1 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk1; operation areaAverage; fields (T); }
+  Q_desks_desk2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk2; operation areaIntegrate; fields (wallHeatFlux); }
+  T_desks_desk2 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk2; operation areaAverage; fields (T); }
+  Q_desks_desk3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk3; operation areaIntegrate; fields (wallHeatFlux); }
+  T_desks_desk3 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk3; operation areaAverage; fields (T); }
+  Q_desks_desk4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk4; operation areaIntegrate; fields (wallHeatFlux); }
+  T_desks_desk4 { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name desk4; operation areaAverage; fields (T); }
+  Q_furniture_cabinet { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name cabinet; operation areaIntegrate; fields (wallHeatFlux); }
+  T_furniture_cabinet { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name cabinet; operation areaAverage; fields (T); }
+  m_supply { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name supply; operation sum; fields (phi); }
+  Tw_supply { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name supply; operation areaAverage; fields (T); }
+  m_return { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation sum; fields (phi); }
+  Tw_return { type surfaceFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType patch; name return; operation areaAverage; fields (T); }
+  vol { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; operation volAverage; fields (T magU); }
+  volmax { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; operation max; fields (T magU); }
+  volmin { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; operation min; fields (T magU); }
+}

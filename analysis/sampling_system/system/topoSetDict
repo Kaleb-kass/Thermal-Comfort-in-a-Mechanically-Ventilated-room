@@ -1,0 +1,9 @@
+FoamFile { version 2.0; format ascii; class dictionary; object topoSetDict; }
+actions
+(
+    { name occupied; type cellSet; action new; source boxToCell; box (0.5 0.5 0.1) (5.5 3.5 1.7); }
+    { name seat1; type cellSet; action new; source boxToCell; box (1.1 0.5 0.1) (2.3 2.0 1.7); }
+    { name seat2; type cellSet; action new; source boxToCell; box (3.6 0.5 0.1) (4.8 2.0 1.7); }
+    { name seat3; type cellSet; action new; source boxToCell; box (1.1 2.1 0.1) (2.3 3.6 1.7); }
+    { name seat4; type cellSet; action new; source boxToCell; box (3.6 2.1 0.1) (4.8 3.6 1.7); }
+);

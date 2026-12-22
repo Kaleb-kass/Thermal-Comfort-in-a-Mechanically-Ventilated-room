@@ -1,0 +1,6 @@
+FoamFile { version 2.0; format ascii; class dictionary; object topoSetDict; }
+actions
+(
+    // occupied zone per EN ISO 7730: 0.1-1.7 m height, >= 0.5 m from walls
+    { name occupied; type cellSet; action new; source boxToCell; box (0.5 0.5 0.1) (5.5 3.5 1.7); }
+);

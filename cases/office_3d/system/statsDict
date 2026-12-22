@@ -1,0 +1,8 @@
+FoamFile { version 2.0; format ascii; class dictionary; object statsDict; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (PMV PPD DR Top T); }
+  occ_volAverage { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType cellSet; name occupied; operation volAverage; fields (PMV PPD DR Top T); }
+  occ_min { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType cellSet; name occupied; operation min; fields (PMV PPD DR Top T); }
+  occ_max { type volFieldValue; libs (fieldFunctionObjects); writeFields no; log no; regionType cellSet; name occupied; operation max; fields (PMV PPD DR Top T); }
+}

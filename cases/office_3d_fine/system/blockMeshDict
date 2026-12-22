@@ -1,0 +1,6 @@
+FoamFile { version 2.0; format ascii; class dictionary; object blockMeshDict; }
+// Office shell 6 x 4 x 2.8 m, z up, 0.1 m background cells (60 x 40 x 28 = 67 200)
+scale 1;
+vertices ((0 0 0) (6 0 0) (6 4 0) (0 4 0) (0 0 2.8) (6 0 2.8) (6 4 2.8) (0 4 2.8));
+blocks ( hex (0 1 2 3 4 5 6 7) (60 40 28) simpleGrading (1 1 1) );
+boundary ( room { type wall; faces ((0 3 2 1) (4 5 6 7) (0 4 7 3) (1 2 6 5) (0 1 5 4) (3 7 6 2)); } );

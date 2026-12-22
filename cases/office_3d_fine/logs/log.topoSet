@@ -1,0 +1,81 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _1653fa08-20260127 OPENFOAM=2406 patch=260127 version=2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : topoSet
+Date   : Dec 09 2026
+Time   : 16:55:45
+Host   : (removed)
+PID    : 41026
+I/O    : uncollated
+Case   : <project>/office_3d_fine
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Reading topoSetDict
+
+Time = 0
+    mesh not changed.
+Created faceSet window
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.5 3.99 0.9) (4.5 4.01 2.4))
+    faceSet window now size 7200
+Created faceSet supply
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.5 1.95 2.79) (4.5 2.05 2.81))
+    faceSet supply now size 5769
+Created faceSet return
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((5 2.8 2.79) (5.5 3.4 2.81))
+    faceSet return now size 5761
+Created faceSet lights
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.4 1.3 2.79) (2 1.9 2.81))
+    faceSet lights now size 6931
+Read set faceSet lights size:6931
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((3.9 1.3 2.79) (4.5 1.9 2.81))
+    faceSet lights now size 13805
+Read set faceSet lights size:13805
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.4 2.7 2.79) (2 3.3 2.81))
+    faceSet lights now size 20689
+Read set faceSet lights size:20689
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((3.9 2.7 2.79) (4.5 3.3 2.81))
+    faceSet lights now size 27625
+Read set faceSet window size:7200
+    Applying source patchToFace
+    Adding all faces of patches: (room) ...
+    Found matching patch room with 50362 faces
+    faceSet window now size 7200
+Read set faceSet supply size:5769
+    Applying source patchToFace
+    Adding all faces of patches: (room) ...
+    Found matching patch room with 50362 faces
+    faceSet supply now size 1920
+Read set faceSet return size:5761
+    Applying source patchToFace
+    Adding all faces of patches: (room) ...
+    Found matching patch room with 50362 faces
+    faceSet return now size 1920
+Read set faceSet lights size:27625
+    Applying source patchToFace
+    Adding all faces of patches: (room) ...
+    Found matching patch room with 50362 faces
+    faceSet lights now size 9216
+
+End
+

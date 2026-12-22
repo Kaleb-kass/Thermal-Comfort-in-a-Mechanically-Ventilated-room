@@ -1,0 +1,32 @@
+FoamFile { version 2.0; format ascii; class dictionary; object analysisA; }
+functions
+{
+  comfort { type comfort; libs (fieldFunctionObjects); clothing 1.0; metabolicRate 1.2; extWork 0.0; relHumidity 40.0; pSat 0.0; tolerance 1e-4; maxClothIter 100; meanVelocity false; writeControl none; log false; }
+  magU { type mag; libs (fieldFunctionObjects); field U; writeControl none; }
+  zone_occupied { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name occupied; operation volAverage; fields (PMV PPD DR Top T magU); }
+  zone_seat1 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat1; operation volAverage; fields (PMV PPD DR Top T magU); }
+  zone_seat2 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat2; operation volAverage; fields (PMV PPD DR Top T magU); }
+  zone_seat3 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat3; operation volAverage; fields (PMV PPD DR Top T magU); }
+  zone_seat4 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat4; operation volAverage; fields (PMV PPD DR Top T magU); }
+  planes { type surfaces; libs (sampling); writeControl writeTime; interpolationScheme cellPoint; surfaceFormat raw; fields (T U PMV PPD DR Top); interpolate true; surfaces (
+    plane_z11 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 2 1.1); normal (0 0 1); } interpolate true; }
+    plane_z01 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 2 0.1); normal (0 0 1); } interpolate true; }
+    plane_x17 { type plane; planeType pointAndNormal; pointAndNormalDict { point (1.7 2 1.4); normal (1 0 0); } interpolate true; }
+    plane_x30 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3.0 2 1.4); normal (1 0 0); } interpolate true; }
+    plane_y10 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 1.0 1.4); normal (0 1 0); } interpolate true; }
+  ); }
+  lines { type sets; libs (sampling); writeControl writeTime; interpolationScheme cellPoint; setFormat raw; fields (T U); sets (
+    vert1 { type uniform; axis distance; start (2.15 1.0 0.05); end (2.15 1.0 2.7); nPoints 60; }
+    plume1 { type uniform; axis distance; start (1.7 1.0 1.5); end (1.7 1.0 2.7); nPoints 60; }
+    vert2 { type uniform; axis distance; start (4.65 1.0 0.05); end (4.65 1.0 2.7); nPoints 60; }
+    plume2 { type uniform; axis distance; start (4.2 1.0 1.5); end (4.2 1.0 2.7); nPoints 60; }
+    vert3 { type uniform; axis distance; start (2.15 2.6 0.05); end (2.15 2.6 2.7); nPoints 60; }
+    plume3 { type uniform; axis distance; start (1.7 2.6 1.5); end (1.7 2.6 2.7); nPoints 60; }
+    vert4 { type uniform; axis distance; start (4.65 2.6 0.05); end (4.65 2.6 2.7); nPoints 60; }
+    plume4 { type uniform; axis distance; start (4.2 2.6 1.5); end (4.2 2.6 2.7); nPoints 60; }
+    win_vert { type uniform; axis distance; start (3.0 3.9 0.02); end (3.0 3.9 2.78); nPoints 60; }
+    win_h015 { type uniform; axis distance; start (3.0 3.0 0.15); end (3.0 3.99 0.15); nPoints 60; }
+    win_h050 { type uniform; axis distance; start (3.0 3.0 0.5); end (3.0 3.99 0.5); nPoints 60; }
+    win_h090 { type uniform; axis distance; start (3.0 3.0 0.88); end (3.0 3.99 0.88); nPoints 60; }
+  ); }
+}

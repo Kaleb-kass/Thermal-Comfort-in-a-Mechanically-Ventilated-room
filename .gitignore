@@ -1,0 +1,6 @@
+processor*/
+postProcessing/
+constant/polyMesh/
+[1-9]*/
+*.foam
+__pycache__/

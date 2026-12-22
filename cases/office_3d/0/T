@@ -1,0 +1,15 @@
+FoamFile { version 2.0; format ascii; class volScalarField; location "0"; object T; }
+dimensions [0 0 0 1 0 0 0];
+internalField uniform 293.15;
+boundaryField
+{
+    room           { type externalWallHeatFluxTemperature; kappaMethod fluidThermo; mode coefficient; Ta constant 291.15; h uniform 1.5; value uniform 293.15; }
+    window         { type externalWallHeatFluxTemperature; kappaMethod fluidThermo; mode coefficient; Ta constant 273.15; h uniform 4.4; value uniform 293.15; }
+    occupants      { type externalWallHeatFluxTemperature; kappaMethod fluidThermo; mode flux; q uniform 44.0; value uniform 293.15; }
+    equipment      { type externalWallHeatFluxTemperature; kappaMethod fluidThermo; mode flux; q uniform 130.0; value uniform 293.15; }
+    lighting       { type externalWallHeatFluxTemperature; kappaMethod fluidThermo; mode flux; q uniform 110.0; value uniform 293.15; }
+    desks          { type zeroGradient; }
+    furniture      { type zeroGradient; }
+    supply         { type fixedValue; value uniform 291.15; }
+    return         { type inletOutlet; inletValue uniform 293.15; value uniform 293.15; }
+}

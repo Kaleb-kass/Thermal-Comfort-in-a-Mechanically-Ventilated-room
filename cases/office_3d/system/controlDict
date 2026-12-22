@@ -1,0 +1,10 @@
+FoamFile { version 2.0; format ascii; class dictionary; object controlDict; }
+application buoyantSimpleFoam;
+startFrom startTime; startTime 0;
+stopAt endTime; endTime 3000;
+deltaT 1;
+writeControl timeStep; writeInterval 500;
+purgeWrite 2;
+writeFormat binary; writePrecision 8;
+timeFormat general; timePrecision 6;
+runTimeModifiable true;

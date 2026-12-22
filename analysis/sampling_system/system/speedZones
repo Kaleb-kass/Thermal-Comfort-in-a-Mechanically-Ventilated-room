@@ -1,0 +1,10 @@
+FoamFile { version 2.0; format ascii; class dictionary; object speedZones; }
+functions
+{
+  magU { type mag; libs (fieldFunctionObjects); field U; writeControl none; }
+  speed_occupied { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name occupied; operation volAverage; fields ("mag(U)"); }
+  speed_seat1 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat1; operation volAverage; fields ("mag(U)"); }
+  speed_seat2 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat2; operation volAverage; fields ("mag(U)"); }
+  speed_seat3 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat3; operation volAverage; fields ("mag(U)"); }
+  speed_seat4 { type volFieldValue; libs (fieldFunctionObjects); writeControl timeStep; writeInterval 1; writeFields no; log no; regionType cellSet; name seat4; operation volAverage; fields ("mag(U)"); }
+}

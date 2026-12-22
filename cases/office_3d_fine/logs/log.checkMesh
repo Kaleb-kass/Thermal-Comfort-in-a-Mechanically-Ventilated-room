@@ -1,0 +1,143 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _1653fa08-20260127 OPENFOAM=2406 patch=260127 version=2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : checkMesh
+Date   : Dec 09 2026
+Time   : 16:55:50
+Host   : (removed)
+PID    : 41033
+I/O    : uncollated
+Case   : <project>/office_3d_fine
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Check mesh...
+
+Time = 0
+
+Mesh stats 
+    points:           1920661
+    faces:            5228666
+    internal faces:   5012864
+    cells:            1656338
+    faces per cell:   6.1832368
+    boundary patches: 42
+    point zones:      1
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     1523592
+    prisms:        12952
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     119794
+    Breakdown of polyhedra by number of faces:
+        faces   number of cells
+            4   2944
+            5   2864
+            6   22038
+            9   77652
+           12   12167
+           15   2100
+           18   29
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+                   Patch    Faces   Points  Surface topology
+                    room    30106    32207  ok (non-closed singly connected)
+                   head1     3340     4198      ok (closed singly connected)
+                  torso1     4640     4734  ok (non-closed singly connected)
+                 thigh1L     1537     1603  ok (non-closed singly connected)
+                  shin1L     1148     1176  ok (non-closed singly connected)
+                 thigh1R     1537     1603  ok (non-closed singly connected)
+                  shin1R     1148     1176  ok (non-closed singly connected)
+                   desk1    14170    14453  ok (non-closed singly connected)
+                monitor1     8736     8823  ok (non-closed singly connected)
+                 laptop1     2544     2636  ok (non-closed singly connected)
+                   head2     3340     4198      ok (closed singly connected)
+                  torso2     4640     4734  ok (non-closed singly connected)
+                 thigh2L     1537     1603  ok (non-closed singly connected)
+                  shin2L     1148     1176  ok (non-closed singly connected)
+                 thigh2R     1537     1603  ok (non-closed singly connected)
+                  shin2R     1148     1176  ok (non-closed singly connected)
+                   desk2    14170    14453  ok (non-closed singly connected)
+                monitor2     8736     8823  ok (non-closed singly connected)
+                 laptop2     2544     2636  ok (non-closed singly connected)
+                   head3     3340     4198      ok (closed singly connected)
+                  torso3     4640     4734  ok (non-closed singly connected)
+                 thigh3L     1537     1603  ok (non-closed singly connected)
+                  shin3L     1148     1176  ok (non-closed singly connected)
+                 thigh3R     1537     1603  ok (non-closed singly connected)
+                  shin3R     1148     1176  ok (non-closed singly connected)
+                   desk3    14170    14453  ok (non-closed singly connected)
+                monitor3     8736     8823  ok (non-closed singly connected)
+                 laptop3     2544     2636  ok (non-closed singly connected)
+                   head4     3340     4198      ok (closed singly connected)
+                  torso4     4640     4734  ok (non-closed singly connected)
+                 thigh4L     1537     1603  ok (non-closed singly connected)
+                  shin4L     1148     1176  ok (non-closed singly connected)
+                 thigh4R     1537     1603  ok (non-closed singly connected)
+                  shin4R     1148     1176  ok (non-closed singly connected)
+                   desk4    14170    14453  ok (non-closed singly connected)
+                monitor4     8736     8823  ok (non-closed singly connected)
+                 laptop4     2544     2636  ok (non-closed singly connected)
+                 cabinet    10240    10413  ok (non-closed singly connected)
+                  window     7200     7381  ok (non-closed singly connected)
+                  supply     1920     2169  ok (non-closed singly connected)
+                  return     1920     2009  ok (non-closed singly connected)
+                  lights     9216     9604  ok (non-closed singly connected)
+                    ".*"   215802   221031      ok (closed singly connected)
+
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    No cellZones found.
+
+Checking basic pointZone addressing...
+               PointZone  PointsBoundingBox
+            frozenPoints       0(1e+150 1e+150 1e+150) (-1e+150 -1e+150 -1e+150)
+
+Checking geometry...
+    Overall domain bounding box (-4.7222486e-06 -0.00011515079 -0.00060082175) (6.0006212 4.0000002 2.800005)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (-4.5556265e-16 9.2291186e-16 2.0287291e-15) OK.
+    Max cell openness = 3.8163916e-16 OK.
+    Max aspect ratio = 3.6637718 OK.
+    Minimum face area = 1.6451125e-05. Maximum face area = 0.010225759.  Face area magnitudes OK.
+    Min volume = 5.4873089e-08. Max volume = 0.0010240851.  Total volume = 64.861055.  Cell volumes OK.
+    Mesh non-orthogonality Max: 39.16346 average: 7.6186723
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 1.1033167 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

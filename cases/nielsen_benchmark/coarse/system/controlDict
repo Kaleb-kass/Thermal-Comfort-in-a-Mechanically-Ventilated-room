@@ -1,0 +1,40 @@
+FoamFile { version 2.0; format ascii; class dictionary; object controlDict; }
+application simpleFoam;
+startFrom startTime; startTime 0;
+stopAt endTime; endTime 8000;
+deltaT 1;
+writeControl timeStep; writeInterval 500;
+purgeWrite 2;
+writeFormat ascii; writePrecision 7;
+timeFormat general; timePrecision 6;
+runTimeModifiable true;
+functions
+{
+    profiles
+    {
+        type sets; libs (sampling);
+        writeControl writeTime;
+        interpolationScheme cellPoint;
+        setFormat raw;
+        fields (U k);
+        sets
+        (
+            x_H  { type uniform; axis y; start (3 0.001 0.05); end (3 2.999 0.05); nPoints 150; }
+            x_2H { type uniform; axis y; start (6 0.001 0.05); end (6 2.999 0.05); nPoints 150; }
+        );
+    }
+    profilesHoriz
+    {
+        type sets; libs (sampling);
+        writeControl writeTime;
+        interpolationScheme cellPoint;
+        setFormat raw;
+        fields (U k);
+        sets
+        (
+            y_top    { type uniform; axis x; start (0.005 2.916 0.05); end (8.995 2.916 0.05); nPoints 300; }
+            y_bottom { type uniform; axis x; start (0.005 0.084 0.05); end (8.995 0.084 0.05); nPoints 300; }
+        );
+    }
+
+}

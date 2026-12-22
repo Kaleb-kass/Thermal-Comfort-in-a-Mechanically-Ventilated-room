@@ -1,0 +1,21 @@
+FoamFile { version 2.0; format ascii; class dictionary; object sampleDict; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (PMV PPD DR Top T U); }
+  planes
+  {
+    type surfaces; libs (sampling);
+    writeControl writeTime;
+    interpolationScheme cellPoint;
+    surfaceFormat raw;
+    fields (T U PMV PPD DR);
+    interpolate true;
+    surfaces
+    (
+      planeY1 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 1.0 0); normal (0 1 0); } interpolate true; }
+      planeY2 { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 2.6 0); normal (0 1 0); } interpolate true; }
+      planeX1 { type plane; planeType pointAndNormal; pointAndNormalDict { point (1.7 2 0); normal (1 0 0); } interpolate true; }
+      planeZ  { type plane; planeType pointAndNormal; pointAndNormalDict { point (3 2 1.1); normal (0 0 1); } interpolate true; }
+    );
+  }
+}

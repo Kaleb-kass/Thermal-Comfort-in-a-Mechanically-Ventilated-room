@@ -1,0 +1,17 @@
+FoamFile { version 2.0; format ascii; class dictionary; object fvSolution; }
+solvers
+{
+    "rho.*" { solver diagonal; }
+    p_rgh      { solver GAMG; smoother GaussSeidel; tolerance 1e-8; relTol 0.01; }
+    p_rghFinal { $p_rgh; relTol 0; }
+    "(U|h|k|omega|CO2)"      { solver smoothSolver; smoother symGaussSeidel; tolerance 1e-8; relTol 0.1; }
+    "(U|h|k|omega|CO2)Final" { solver smoothSolver; smoother symGaussSeidel; tolerance 1e-8; relTol 0; }
+}
+PIMPLE
+{
+    momentumPredictor yes;
+    nOuterCorrectors 2;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    pRefCell 0; pRefValue 100000;
+}

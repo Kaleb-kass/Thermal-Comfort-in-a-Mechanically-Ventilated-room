@@ -1,0 +1,11 @@
+FoamFile { version 2.0; format ascii; class dictionary; object topoSetDict; }
+actions
+(
+    { name window; type faceSet; action new; source boxToFace; box (1.5 3.99 0.9) (4.5 4.01 2.4); }
+    { name supply; type faceSet; action new; source boxToFace; box (1.5 1.95 2.79) (4.5 2.05 2.81); }
+    { name return; type faceSet; action new; source boxToFace; box (5.0 2.8 2.79) (5.5 3.4 2.81); }
+    { name lights; type faceSet; action new; source boxToFace; box (1.4 1.3 2.79) (2.0 1.9000000000000001 2.81); }
+    { name lights; type faceSet; action add; source boxToFace; box (3.9000000000000004 1.3 2.79) (4.5 1.9000000000000001 2.81); }
+    { name lights; type faceSet; action add; source boxToFace; box (1.4 2.7 2.79) (2.0 3.3 2.81); }
+    { name lights; type faceSet; action add; source boxToFace; box (3.9000000000000004 2.7 2.79) (4.5 3.3 2.81); }
+);

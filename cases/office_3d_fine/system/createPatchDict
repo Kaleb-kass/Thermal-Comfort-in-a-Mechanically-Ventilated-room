@@ -1,0 +1,9 @@
+FoamFile { version 2.0; format ascii; class dictionary; object createPatchDict; }
+pointSync false;
+patches
+(
+    { name window; patchInfo { type wall; inGroups (glazing); } constructFrom set; set window; }
+    { name supply; patchInfo { type patch; }                    constructFrom set; set supply; }
+    { name return; patchInfo { type patch; }                    constructFrom set; set return; }
+    { name lights; patchInfo { type wall; inGroups (lighting); } constructFrom set; set lights; }
+);

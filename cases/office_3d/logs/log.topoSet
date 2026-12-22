@@ -1,0 +1,61 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2406                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _1653fa08-20260127 OPENFOAM=2406 patch=260127 version=2406
+Arch   : "LSB;label=32;scalar=64"
+Exec   : topoSet
+Date   : Dec 09 2026
+Time   : 13:48:52
+Host   : (removed)
+PID    : 13025
+I/O    : uncollated
+Case   : ~/OpenFOAM/kaleb-v2406/run/office_3d
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Reading topoSetDict
+
+Time = 0
+    mesh not changed.
+Created faceSet window
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.5 3.99 0.9) (4.5 4.01 2.4))
+    faceSet window now size 450
+Created faceSet supply
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.5 1.95 2.79) (4.5 2.05 2.81))
+    faceSet supply now size 30
+Created faceSet return
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((5 2.8 2.79) (5.5 3.4 2.81))
+    faceSet return now size 30
+Created faceSet lights
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.4 1.3 2.79) (2 1.9 2.81))
+    faceSet lights now size 36
+Read set faceSet lights size:36
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((3.9 1.3 2.79) (4.5 1.9 2.81))
+    faceSet lights now size 72
+Read set faceSet lights size:72
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((1.4 2.7 2.79) (2 3.3 2.81))
+    faceSet lights now size 108
+Read set faceSet lights size:108
+    Applying source boxToFace
+    Adding faces with centre within boxes 1((3.9 2.7 2.79) (4.5 3.3 2.81))
+    faceSet lights now size 144
+
+End
+

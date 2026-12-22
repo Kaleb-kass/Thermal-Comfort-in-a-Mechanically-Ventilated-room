@@ -1,0 +1,11 @@
+FoamFile { version 2.0; format ascii; class dictionary; object videoDict; }
+functions
+{
+  rd { type readFields; libs (fieldFunctionObjects); fields (T U); }
+  videoPlanes
+  {
+    type surfaces; libs (sampling); writeControl writeTime;
+    interpolationScheme cellPoint; surfaceFormat raw; fields (T U); interpolate true;
+    surfaces ( planeX1 { type plane; planeType pointAndNormal; pointAndNormalDict { point (1.7 2 0); normal (1 0 0); } interpolate true; } );
+  }
+}
