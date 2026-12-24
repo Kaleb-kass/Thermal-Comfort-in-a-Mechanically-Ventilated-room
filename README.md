@@ -11,6 +11,10 @@ Three-dimensional buoyant CFD of an office in winter, tested against a published
 
 📄 **[Full report (PDF)](academic_report/output/Office_CFD_airflow_energy_comfort_report.pdf)** · [Compact version](academic_report/output/Office_CFD_report_compact.pdf) · 🎬 [Airflow animation](results/video/office_airflow_smooth.webm)
 
+![Animation of the airflow in the four-person office](results/video/office_air_animation.gif)
+
+*3D view of the airflow in the office: supply air from the ceiling slot and its circulation around the occupants.*
+
 ![Time-averaged air speed, streamlines and air temperature](academic_report/figures/f_flow_mean.png)
 
 *Time-averaged air speed with streamlines (left) and air temperature (right): plan at seated head height (top) and section through two seats (bottom).*
