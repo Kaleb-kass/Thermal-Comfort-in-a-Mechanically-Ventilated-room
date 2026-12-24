@@ -4,3 +4,16 @@ constant/polyMesh/
 [1-9]*/
 *.foam
 __pycache__/
+
+# local files kept out of the repository
+/*.webm
+*.lnk
+
+# report build intermediates, duplicates and unused figures
+academic_report/output/word/
+*.zip
+academic_report/output/Office_CFD_airflow_energy_comfort_report_latex/
+academic_report/figures/f04_nielsen_lines.png
+academic_report/figures/f05_section_x.png
+academic_report/figures/f06_section_y.png
+academic_report/figures/eq/eq_f640c72c57.png
